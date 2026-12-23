@@ -1,0 +1,4 @@
+PASS  Source, job script, account, log, reference and all 14 CSV rows agree.
+Totals at n <= 2000000 only: 11645290 1889340 43751 29395 19793 9972
+PASS  Reconstructed 680 witnesses, including 490 with composite n.
+PASS  Independent divisor enumeration reproduced all 14 cumulative rows.

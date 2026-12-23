@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "Please cite this verification dataset when using its code, tables or logs."
+type: dataset
+title: "Verification data and code for A local divisor inequality for the Erdős–Straus equation"
+authors:
+  - family-names: Elafifi
+    given-names: Oussama
+    orcid: "https://orcid.org/0000-0002-8104-0148"
+version: "1.0.0"
+doi: "10.5281/zenodo.25554226"
+keywords:
+  - Egyptian fractions
+  - divisor counts
+  - analytic number theory
+  - Lean 4

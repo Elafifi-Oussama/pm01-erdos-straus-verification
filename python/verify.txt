@@ -1,0 +1,19 @@
+680 witnesses (e, k, n, p, A, B)
+Maximum k (59, 646, 38113, 152393, 2, 0)
+Maximum p (1327, 474, 628997, 2514661, 2, 0)
+k=2, discarded 4 vectors in 2 pairs at target 1
+F2 = 4 + u, J2 <= 759/320 < 2.372
+k=3, discarded 12 vectors in 6 pairs at target 1
+F3 = 21 + 3u, J3 <= 16457/16200 < 1.016
+k=4, discarded 28 vectors in 14 pairs at target 1
+F4 = 82 + 7u, J4 <= 25712263/497664000 < 0.052
+Rounded numerator = 70176/125 + (11568/125)u
+delta=0, r=3, row bound 14464/6825 <= 2.120
+delta=0, r=4, row bound 2659/1000 <= 2.659
+delta=0, r=5, row bound 1529/2500 <= 0.612
+delta=1, r=2, row bound 39808/23985 <= 1.660
+delta=1, r=3, row bound 3623/1750 <= 2.071
+delta=1, r=4, row bound 1303/5600 <= 0.233
+e=1785, phi=768, u=16, R_e = 2659/1000 = 2.659
+8 log(3/2) > 152048/46875
+8 log(3/2) - 2.659 > 0.58 + 1759/375000 > 0.58

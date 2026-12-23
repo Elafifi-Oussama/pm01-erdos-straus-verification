@@ -1,0 +1,3 @@
+1 <= n <= 1000000 | direct counts, signed formula and positive gaps
+e=7  admissible=141502  failures=4131  I=1115  II=434  III=2582  PASS
+e=9  admissible=141642  failures=4610  I=167  II=695  III=3748  PASS
